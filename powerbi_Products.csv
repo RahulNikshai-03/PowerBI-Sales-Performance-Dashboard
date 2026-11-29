@@ -1,0 +1,23 @@
+ProductID,ProductName,Category,Sub-Category,UnitPrice
+P001,Redmi Note 13,Electronics,Mobiles,15000
+P002,Samsung Galaxy M34,Electronics,Mobiles,17000
+P003,iPhone 15,Electronics,Mobiles,72000
+P004,HP Pavilion 14,Electronics,Laptops,58000
+P005,Lenovo IdeaPad Slim,electronics ,Laptops,48000
+P006,Dell Inspiron 15,Electronics,Laptops,62000
+P007,boAt Airdopes,Electronics,Accessories,1500
+P008,Logitech Mouse,Electronics,Accessories,800
+P009,Power Bank 20000mAh,Electronics,Accessories,1800
+P010,Ergonomic Office Chair,Furniture,Chairs,9500
+P011,Plastic Chair,Furniture,Chairs,900
+P012,Study Table,Furniture,Tables,6500
+P013,Dining Table 4-Seater,Furniture,Tables,18000
+P014,Bookshelf, Furniture,Storage,4500
+P015,Steel Almirah,Furniture,Storage,12000
+P016,A4 Ream 500,Office Supplies,Paper,350
+P017,Notebook Pack,Office Supplies,Paper,240
+P018,Ring Binder,Office Supplies,Binders,180
+P019,File Folder Set,Office Supplies,Binders,300
+P020,Marker Set,Office Supplies,Art,220
+P021,Whiteboard,Office Supplies,Art,2500
+,Sample Item,,,

@@ -1,0 +1,103 @@
+CustomerID,Name,City,Region,Segment
+C001,Suresh Nair,Bengaluru,South,Consumer
+C002,Rahul Menon,Coimbatore,South,Consumer
+C003,Vikram Nair,Bengaluru,South,Corporate
+C004,Vikram Kumar,Coimbatore, south  ,Corporate
+C005,Manoj Menon,Bhubaneswar,East,Consumer
+C006,Pooja Gupta,Chennai,South,Consumer
+C007,Sneha Iyer,Lucknow,North,Consumer
+C008,Ritu Patel,Ahmedabad,West,Small Business
+C009,Aditya Iyer,Kolkata,East,Corporate
+C010,Rahul Sharma,Pune   ,West,Corporate
+C011,Ananya Iyer,Mumbai,West,Consumer
+C012,Divya Gupta,Patna,East,Consumer
+C013,Ritu Joshi,Mumbai,West,Consumer
+C014,Manoj Das,Chandigarh,North,Consumer
+C015,Priya Nair,Lucknow,North,Small Business
+C016,Suresh Iyer,Surat,West,Consumer
+C017,Lakshmi Das,Pune,West,Small Business
+C018,Suresh Reddy,Bhubaneswar, east  ,Consumer
+C019,Sanjay Das,Surat,West,Consumer
+C020,Rahul Sharma,Jaipur,North,Small Business
+C021,Pooja Menon,Chandigarh,North,Consumer
+C022,Nikhil Patel,Guwahati,East,Small Business
+C023,Deepa Patel,Bengaluru,South,Corporate
+C024,Meera Das,Mumbai,West,Consumer
+C025,Nikhil Reddy,Hyderabad,South,Corporate
+C026,Nikhil Menon,Hyderabad,South,Consumer
+C027,Deepa Singh,Pune,West,Small Business
+C028,Arjun Iyer,Surat,West,Small Business
+C029,Priya Nair,Pune,West,Small Business
+C030,Lakshmi Iyer,Bengaluru, south  ,Small Business
+C031,Lakshmi Singh,Chandigarh,North,Consumer
+C032,Deepa Kumar,Bhubaneswar,East,Corporate
+C033,Kavya Rao,Surat,West,Small Business
+C034,Ananya Nair,Kolkata   ,East,Consumer
+C035,Deepa Nair,Coimbatore,South,Corporate
+C036,Priya Nair,Bengaluru,South,Consumer
+C037,Rahul Singh,Hyderabad,South,Consumer
+C038,Deepa Reddy,Bhubaneswar,East,Corporate
+C039,Lakshmi Das,Bhubaneswar,East,Consumer
+C040,Kavya Das,Kochi,South,Consumer
+C041,Priya Das,Bengaluru,South,Corporate
+C042,Vikram Nair,Chennai,South,Corporate
+C043,Divya Patel,Jaipur,North,Consumer
+C044,Deepa Iyer,Kochi,South,Consumer
+C045,Ananya Reddy,Bengaluru, south  ,Consumer
+C046,Aditya Sharma,Bhubaneswar,East,Consumer
+C047,Suresh Rao,Kochi,South,Consumer
+C048,Vikram Patel,Bhubaneswar,East,Consumer
+C049,Deepa Sharma,Coimbatore,South,Corporate
+C050,Sanjay Rao,Bengaluru,South,Corporate
+C051,Nikhil Iyer,Delhi,North,Small Business
+C052,Rahul Joshi,Coimbatore,South,Small Business
+C053,Sanjay Nair,Kolkata,East,Corporate
+C054,Rahul Das,Coimbatore,South,Corporate
+C055,Vikram Joshi,Ahmedabad,West,Corporate
+C056,Aditya Reddy,Lucknow,North,Corporate
+C057,Rohit Iyer,Surat,West,Consumer
+C058,Deepa Nair,Bengaluru,South,Corporate
+C059,Rahul Nair,Lucknow, north  ,Consumer
+C060,Deepa Kumar,Jaipur,North,Consumer
+C061,Meera Joshi,Coimbatore,South,Consumer
+C062,Sneha Iyer,Lucknow,North,Corporate
+C063,Meera Menon,Lucknow   ,North,Consumer
+C064,Suresh Singh,Pune,West,Consumer
+C065,Pooja Patel,Bengaluru,South,Consumer
+C066,Suresh Reddy,Pune,West,Corporate
+C067,Sneha Iyer,Kolkata,East,Small Business
+C068,Kavya Menon,Delhi,North,Corporate
+C069,Priya Patel,Bhubaneswar,East,Consumer
+C070,Vikram Joshi,Hyderabad,South,Consumer
+C071,Deepa Das,Hyderabad,South,Small Business
+C072,Divya Reddy,Chandigarh, north  ,Small Business
+C073,Rohit Das,Chennai,South,Small Business
+C074,Divya Kumar,Lucknow,North,Consumer
+C075,Ananya Nair,Kochi,South,Small Business
+C076,Meera Nair,Patna,East,Consumer
+C077,Rohit Patel,Jaipur,North,Small Business
+C078,Nikhil Das,Ahmedabad,West,Corporate
+C079,Sneha Patel,Mumbai,West,Consumer
+C080,Sneha Menon,Mumbai,West,Consumer
+C081,Ritu Singh,Surat,West,Consumer
+C082,Priya Kumar,Lucknow,North,Consumer
+C083,Pooja Iyer,Lucknow,North,Small Business
+C084,Sneha Kumar,Ahmedabad,West,Small Business
+C085,Rohit Das,Surat,West,Corporate
+C086,Pooja Joshi,Chandigarh,North,Small Business
+C087,Aditya Singh,Lucknow, north  ,Small Business
+C088,Vikram Das,Ahmedabad,West,Corporate
+C089,Manoj Rao,Surat,West,Corporate
+C090,Rahul Patel,Bhubaneswar,East,Corporate
+C091,Ananya Joshi,Mumbai,West,Consumer
+C092,Arjun Sharma,Chandigarh,North,Consumer
+C093,Manoj Das,Kolkata,East,Small Business
+C094,Lakshmi Das,Jaipur,North,Consumer
+C095,Pooja Nair,Bengaluru,South,Consumer
+C096,Deepa Nair,Kolkata,East,Small Business
+C097,Karthik Rao,Kochi,South,Corporate
+C098,Ritu Kumar,Surat,West,Small Business
+C099,Divya Kumar,Guwahati,East,Small Business
+C100,Ananya Joshi,Patna,East,Consumer
+,Unknown,,,
+,,,,
